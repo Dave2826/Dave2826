@@ -1,202 +1,59 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="David Morales Guerrero" width="100%" />
-</div>
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/david-morales-guerrero-0b9849262/">LinkedIn</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/Dave2826?tab=repositories">Repositories</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:david.morales@tecdesoftware.edu.mx">Email</a>
+<img src="./assets/hero.svg" width="100%" alt="David Morales (Viper), software development student in Mérida, Yucatán">
+
+<a href="https://www.linkedin.com/in/david-morales-guerrero-0b9849262/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+<a href="mailto:david.morales@tecdesoftware.edu.mx"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://github.com/Dave2826?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
+
 </div>
 
 <br>
 
-## Software Development Student · IT Technician
+<img src="./assets/terminal.svg" width="100%" alt="About me: software student and IT technician working with React, Next.js, TypeScript, Tailwind CSS and Azure">
 
-Software Development student and IT Technician based in Mérida, Yucatán, Mexico, with 9+ years of professional experience in technical support, computer maintenance, networking and information analysis.
+## ⚡ Stack
 
-Currently building my software engineering profile through academic work and practical projects, with a focus on backend development, databases, REST APIs, cloud technologies and applied artificial intelligence.
+<img src="./assets/stack.svg" width="100%" alt="React, Next.js, TypeScript, Tailwind CSS, HTML, CSS, Azure, C#, PostgreSQL, Java, Spring Boot, Python, FastAPI, GraphQL, Flutter, Docker, Git, AWS">
 
-I am currently looking for Dual-program placements, internships and junior software development opportunities.
-
-## Professional advantage
-
-| Experience | Development | Engineering mindset |
-|---|---|---|
-| 9+ years working with IT, hardware, support and networking | C#/.NET, SQL, APIs, Python and web development | Problem solving, documentation, organization and continuous learning |
-
-This combination allows me to approach software projects from both the development side and the real technical environment where systems are used.
-
-## Engineering stack
-
-<table>
-<tr>
-<td width="33%"><strong>Backend</strong><br>C# · .NET · ASP.NET MVC · Python</td>
-<td width="33%"><strong>Data</strong><br>SQL · PostgreSQL · Database Design</td>
-<td width="33%"><strong>APIs & Cloud</strong><br>REST APIs · AWS · Cloud Operations</td>
-</tr>
-<tr>
-<td><strong>Web</strong><br>HTML · CSS · JavaScript</td>
-<td><strong>Tools</strong><br>Git · GitHub · Linux · Visual Studio</td>
-<td><strong>Engineering</strong><br>Architecture · Documentation · Problem Solving</td>
-</tr>
-</table>
+## 🚀 Featured projects
 
 <div align="center">
-
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
+<a href="https://github.com/Dave2826/Atlas"><img src="./assets/card-atlas.svg" width="49%" alt="Atlas: inventory and sales system"></a>
+<a href="https://github.com/Dave2826/FinTrack-5"><img src="./assets/card-fintrack.svg" width="49%" alt="FinTrack-5: finance API and dashboard"></a>
+<a href="https://github.com/Dave2826/MotoTrack"><img src="./assets/card-mototrack.svg" width="49%" alt="MotoTrack: motorcycle maintenance tracking"></a>
+<a href="https://github.com/Dave2826/rive-login-experience"><img src="./assets/card-rive.svg" width="49%" alt="Animated Flutter login with Spring Boot backend"></a>
 </div>
 
-## Featured projects
+## 🧰 Why me
 
-<table>
-<tr>
-<td width="50%">
+I bring **9+ years of hands-on IT** (support, hardware, networking, information analysis) into software development. I know the code, and I also know the real place where it has to run.
 
-### MotoTrack
-
-<strong>C# · .NET · SQL · CRUD · Business Logic</strong>
-
-Motorcycle management platform focused on structured data, CRUD operations, business rules and practical application development.
-
-<a href="https://github.com/Dave2826/MotoTrack">View repository →</a>
-
-</td>
-<td width="50%">
-
-### Atlas
-
-<strong>C# · ASP.NET MVC · PostgreSQL · JavaScript</strong>
-
-Business management platform designed for a family-owned retail store, focused on inventory, sales operations and process organization.
-
-<a href="https://github.com/Dave2826/Atlas">View repository →</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### MotoMods API
-
-<strong>Backend · REST API · Motorcycle data</strong>
-
-Backend project focused on API development and structured motorcycle-related data management.
-
-<a href="https://github.com/Dave2826/MotoMods-API">View repository →</a>
-
-</td>
-<td width="50%">
-
-### Software architecture & academic projects
-
-<strong>Architecture · Databases · Web · APIs</strong>
-
-Academic work covering software architecture, databases, web development, programming fundamentals and application design.
-
-<a href="https://github.com/Dave2826?tab=repositories">Explore repositories →</a>
-
-</td>
-</tr>
-</table>
-
-## Technical focus
-
-<table>
-<tr>
-<td width="50%">
-
-<strong>Backend & application development</strong>
-
-C#, .NET, ASP.NET MVC, Python, REST APIs, CRUD operations, business logic and application architecture.
-
-</td>
-<td width="50%">
-
-<strong>Databases & data</strong>
-
-SQL, PostgreSQL, relational modeling, normalization, database design, queries and structured data management.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-<strong>Cloud & infrastructure</strong>
-
-AWS fundamentals, Cloud Operations, Linux, Git, GitHub and practical IT infrastructure knowledge.
-
-</td>
-<td width="50%">
-
-<strong>Applied AI</strong>
-
-Practical uses of artificial intelligence for software development, automation, planning and problem solving.
-
-</td>
-</tr>
-</table>
-
-## Certifications & training
+<details>
+<summary><b>🎓 Certifications & training</b></summary>
+<br>
 
 | Area | Certification / Training |
 |---|---|
-| Cloud | AWS Academy Graduate — Cloud Operations |
-| Cloud | AWS Academy Graduate — Cloud Foundations |
-| Artificial Intelligence | AI Fundamentals |
-| Artificial Intelligence | AI for Brainstorming and Planning |
+| Cloud | AWS Academy Graduate: Cloud Operations |
+| Cloud | AWS Academy Graduate: Cloud Foundations |
+| AI | AI Fundamentals |
+| AI | AI for Brainstorming and Planning |
 | Cybersecurity | Administration of Cyber Threats |
 | Networking | Cisco Networking |
 | Databases | SQL Fundamentals |
 | Hardware | Computer Architecture |
 | Security | Interpretation of ISO 27001:2022 |
 
-## Currently learning
+</details>
 
-`C# & .NET` · `SQL & PostgreSQL` · `REST API Development` · `AWS` · `Python` · `Applied AI` · `Software Architecture`
-
-## GitHub activity
+## 🐍 My contributions, eaten live
 
 <div align="center">
-
-[![GitHub followers](https://img.shields.io/github/followers/Dave2826?style=for-the-badge&logo=github&label=Followers)](https://github.com/Dave2826)
-[![GitHub stars](https://img.shields.io/github/stars/Dave2826?style=for-the-badge&logo=github&label=Stars)](https://github.com/Dave2826?tab=repositories)
-[![GitHub profile](https://img.shields.io/badge/GitHub-Dave2826-181717?style=for-the-badge&logo=github)](https://github.com/Dave2826)
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dave2826/Dave2826/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Dave2826/Dave2826/output/snake.svg" width="100%" alt="Snake animation eating my contribution graph">
+</picture>
 </div>
 
-My contribution history and development activity are displayed directly by GitHub on my profile.
-
-## Professional profile
-
-My background combines hands-on IT experience with formal software development training. I approach development from both sides: understanding the technical problem, the environment where the system will operate and the software solution required.
-
-I value clean organization, documentation, teamwork, continuous learning and selecting the tools that best fit the project.
-
-## Contact
-
-I am open to software development opportunities, Dual-program placements, internships, collaborative projects and technical conversations.
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/david-morales-guerrero-0b9849262/">LinkedIn</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:david.morales@tecdesoftware.edu.mx">david.morales@tecdesoftware.edu.mx</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/Dave2826">github.com/Dave2826</a>
-</div>
-
-<br>
-
-<div align="center">
-  <sub>Software Development Student · IT Technician · Mérida, Yucatán, Mexico</sub>
-</div>
+<img src="./assets/footer.svg" width="100%" alt="Thanks for visiting">
