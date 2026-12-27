@@ -11,8 +11,7 @@
 @keyframes type{0%{transform:scaleX(0)}10.00%{transform:scaleX(1)}21.50%{transform:scaleX(1)}24.80%,100%{transform:scaleX(0)}}
 .role{opacity:0;animation:show 16s steps(1,end) infinite}@keyframes show{0%{opacity:1}25.0%,100%{opacity:0}}
 .blink{animation:blink 1s steps(1,end) infinite}@keyframes blink{50%{opacity:0}}
-.name{animation:rise 1.2s cubic-bezier(.2,.8,.2,1) both}@keyframes rise{from{opacity:0;transform:translateY(18px)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+.name{animation:rise 1.2s cubic-bezier(.2,.8,.2,1) both}@keyframes rise{from{opacity:0;transform:translateY(18px)}}</style>
 <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#04050D"/><stop offset=".6" stop-color="#150F3A"/><stop offset="1" stop-color="#4C1D5F"/></linearGradient>
 <linearGradient id="nm" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="600" y2="0" spreadMethod="reflect"><stop stop-color="#22D3EE"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/><animateTransform attributeName="gradientTransform" type="translate" values="0 0;1200 0" dur="8s" repeatCount="indefinite"/></linearGradient>
 <linearGradient id="beam"><stop stop-color="#FBBF24" stop-opacity=".65"/><stop offset="1" stop-color="#FBBF24" stop-opacity="0"/></linearGradient>
